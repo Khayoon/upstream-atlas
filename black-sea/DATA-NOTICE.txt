@@ -15,3 +15,5 @@ MP4 Muxer by Vanilagy: MIT licence retained in vendor/mp4-muxer-LICENSE.txt. The
 First-party application code is not licensed for reuse by publication of generated browser assets. Browser-delivered code and geographic data remain inspectable.
 
 Supplementary delta channels: Natural Earth river geometry. Tulcea bifurcation interpretation: Oaie et al. (2015), GeoEcoMar, https://www.geoecomar.ro/website/publicatii/Nr.21-2015/21_02_OAIE_2015.pdf. Supplementary display geometry is excluded from HydroRIVERS network-length totals.
+
+Reviewed sea-connected lagoon outlets: Yeysk estuary (doi:10.1088/1755-1315/1061/1/012020), Syvash (Ramsar site 769), and Donuzlav (LOICZ coastal-seas report 19). Terminal source geometry and HydroRIVERS lengths are retained; no open-water connector is fabricated. Inland ENDO polygons are excluded from the drainage display.
